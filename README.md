@@ -1,6 +1,6 @@
 
 Kelompok 3
 - Tri Prasetyo
-- alya shasalbilla
+- Alya Salsabila Az Zahra
 - Rizky Hermawan
-- Leo
+- Leo Anindya Putra Nugraha
