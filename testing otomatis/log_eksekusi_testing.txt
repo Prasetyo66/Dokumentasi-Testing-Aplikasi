@@ -1,0 +1,167 @@
+================================================================
+SKRIP   : test_fitur_portal.py
+PERINTAH: python -B test_fitur_portal.py
+WAKTU   : 2026-12-08 22:18:17
+================================================================
+Browser  : Edge 158.0.4370.61 (headless)
+Viewport : 1280x900 | Muat awal: 1043 ms | responseEnd: 943 ms
+------------------------------------------------------------------------------
+[PASS] P-01 | Judul halaman beranda sesuai | Positif | 17 ms
+        harapan : Title memuat 'Portal Layanan Terpadu'
+        aktual  : title='Portal Layanan Terpadu - Balai Penilaian Kompetensi'
+[PASS] P-02 | Identitas portal tampil (merek + heading) | Positif | 138 ms
+        harapan : Navbar memuat 'PORTAL LAYANAN TERPADU' dan ada heading h1
+        aktual  : merek='PORTAL LAYANAN TERPADU Balai Penilaian Kompetensi • SIRAMEN ' | h1='Layanan Balai Penilaian Kompetensi'
+[PASS] P-03 | Dua kartu layanan publik tampil | Positif | 62 ms
+        harapan : Tepat 2 kartu: Penilaian Pelayanan dan Survey Kepuasan Masyarakat
+        aktual  : 2 kartu: Penilaian Pelayanan / Survey Kepuasan Masyarakat
+[PASS] P-04 | Kelengkapan elemen tiap kartu layanan | Positif | 148 ms
+        harapan : Setiap kartu punya lencana AKSES PUBLIK, teks 'Buka Layanan', dan panah
+        aktual  : AKSES PUBLIK|Buka Layanan →|panah=1 ; AKSES PUBLIK|Buka Layanan →|panah=1
+[PASS] P-05 | Tombol Login Pegawai (SSO) tersedia | Positif | 38 ms
+        harapan : Teks memuat 'Login Pegawai' dan href berakhir /sso/login.php
+        aktual  : teks='🔐 Login Pegawai (SSO)' | href='https://www.balaipensi.my.id/sso/login.php'
+[PASS] P-06 | Navigasi tombol SSO menuju halaman login | Positif | 5222 ms
+        harapan : Berpindah ke /sso/login.php dan form login muncul
+        aktual  : url='https://www.balaipensi.my.id/sso/login.php' | title='Portal Single Sign-On - Balai Penilaian Kompetensi'
+[PASS] P-07 | Waktu muat beranda masih wajar | Positif | 5314 ms
+        harapan : Waktu respons halaman <= 6000 ms
+        aktual  : responseEnd=5244 ms (ambang 6000 ms)
+[PASS] P-08 | URL lama /login.php tidak menyajikan form login | Negatif | 2134 ms
+        harapan : Tidak ada field identitas maupun form login pada URL lama
+        aktual  : form login=0 | isi halaman='[an error occurred while processing this directive]'
+[PASS] P-09 | Tata letak beranda tidak melebar di layar ponsel | Positif | 1858 ms
+        harapan : Tidak ada scroll horizontal pada viewport 390x844
+        aktual  : scrollWidth=390 px vs viewport=390 px
+------------------------------------------------------------------------------
+RINGKASAN Portal Beranda (/) : 9 kasus | 9 PASS | 0 FAIL | 21.4 s
+Screenshot : bukti_fitur_portal.png (34 KB)
+RINGKASAN_JSON {"fitur": "Portal Beranda (/)", "berkas": "test_fitur_portal.py", "total": 9, "pass": 9, "fail": 0, "durasi_total_s": 21.4, "bukti": "bukti_fitur_portal.png", "kasus": [{"kode": "P-01", "nama": "Judul halaman beranda sesuai", "jenis": "Positif", "harapan": "Title memuat 'Portal Layanan Terpadu'", "aktual": "title='Portal Layanan Terpadu - Balai Penilaian Kompetensi'", "status": "PASS", "durasi_ms": 17}, {"kode": "P-02", "nama": "Identitas portal tampil (merek + heading)", "jenis": "Positif", "harapan": "Navbar memuat 'PORTAL LAYANAN TERPADU' dan ada heading h1", "aktual": "merek='PORTAL LAYANAN TERPADU Balai Penilaian Kompetensi • SIRAMEN ' | h1='Layanan Balai Penilaian Kompetensi'", "status": "PASS", "durasi_ms": 138}, {"kode": "P-03", "nama": "Dua kartu layanan publik tampil", "jenis": "Positif", "harapan": "Tepat 2 kartu: Penilaian Pelayanan dan Survey Kepuasan Masyarakat", "aktual": "2 kartu: Penilaian Pelayanan / Survey Kepuasan Masyarakat", "status": "PASS", "durasi_ms": 62}, {"kode": "P-04", "nama": "Kelengkapan elemen tiap kartu layanan", "jenis": "Positif", "harapan": "Setiap kartu punya lencana AKSES PUBLIK, teks 'Buka Layanan', dan panah", "aktual": "AKSES PUBLIK|Buka Layanan →|panah=1 ; AKSES PUBLIK|Buka Layanan →|panah=1", "status": "PASS", "durasi_ms": 148}, {"kode": "P-05", "nama": "Tombol Login Pegawai (SSO) tersedia", "jenis": "Positif", "harapan": "Teks memuat 'Login Pegawai' dan href berakhir /sso/login.php", "aktual": "teks='🔐 Login Pegawai (SSO)' | href='https://www.balaipensi.my.id/sso/login.php'", "status": "PASS", "durasi_ms": 38}, {"kode": "P-06", "nama": "Navigasi tombol SSO menuju halaman login", "jenis": "Positif", "harapan": "Berpindah ke /sso/login.php dan form login muncul", "aktual": "url='https://www.balaipensi.my.id/sso/login.php' | title='Portal Single Sign-On - Balai Penilaian Kompetensi'", "status": "PASS", "durasi_ms": 5222}, {"kode": "P-07", "nama": "Waktu muat beranda masih wajar", "jenis": "Positif", "harapan": "Waktu respons halaman <= 6000 ms", "aktual": "responseEnd=5244 ms (ambang 6000 ms)", "status": "PASS", "durasi_ms": 5314}, {"kode": "P-08", "nama": "URL lama /login.php tidak menyajikan form login", "jenis": "Negatif", "harapan": "Tidak ada field identitas maupun form login pada URL lama", "aktual": "form login=0 | isi halaman='[an error occurred while processing this directive]'", "status": "PASS", "durasi_ms": 2134}, {"kode": "P-09", "nama": "Tata letak beranda tidak melebar di layar ponsel", "jenis": "Positif", "harapan": "Tidak ada scroll horizontal pada viewport 390x844", "aktual": "scrollWidth=390 px vs viewport=390 px", "status": "PASS", "durasi_ms": 1858}]}
+EXIT    : 0
+
+================================================================
+SKRIP   : test_fitur_login.py
+PERINTAH: python -B test_fitur_login.py
+WAKTU   : 2026-12-08 22:18:39
+================================================================
+Browser  : Edge 158.0.4370.61 (headless)
+Muat awal: 522 ms | responseEnd: 412 ms | data uji: sintetis
+------------------------------------------------------------------------------
+[PASS] L-01 | Halaman login SSO tampil | Positif | 69 ms
+        harapan : Title memuat 'Single Sign-On' dan ada heading portal
+        aktual  : title='Portal Single Sign-On - Balai Penilaian Kompetensi'
+[PASS] L-02 | Struktur field login sesuai kontrak | Positif | 120 ms
+        harapan : Field identitas (text) dan password (password) wajib diisi, action ke login.php
+        aktual  : identitas=text required=true | password=password required=true | action='https://www.balaipensi.my.id/sso/login.php'
+[PASS] L-03 | Submit kosong ditahan validasi klien | Negatif | 1634 ms
+        harapan : Form tidak terkirim dan tetap di halaman login
+        aktual  : url tetap=True | form valid=False (validasi klien menahan submit)
+[PASS] L-04 | Kredensial dummy ditolak dengan pesan galat | Negatif | 1898 ms
+        harapan : Tetap di halaman login dan muncul pesan kredensial tidak sesuai
+        aktual  : pesan='Username/NIP atau kata sandi tidak sesuai.' | url='https://www.balaipensi.my.id/sso/login.php'
+[PASS] L-05 | Percobaan login gagal tidak membentuk sesi | Negatif | 6778 ms
+        harapan : Membuka /sso/portal.php tetap diarahkan ke form login
+        aktual  : akses /sso/portal.php setelah gagal login -> 'Portal Single Sign-On - Balai Penilaian Kompetensi'
+[PASS] L-06 | Muatan SQL injection tidak meloloskan autentikasi | Negatif | 3936 ms
+        harapan : Login tetap gagal dan form login masih tampil
+        aktual  : setelah muatan SQLi: url='https://www.balaipensi.my.id/sso/login.php' | form login tampil=True
+[PASS] L-07 | Muatan XSS tidak dieksekusi/tercermin mentah | Negatif | 4202 ms
+        harapan : Tidak ada alert dan payload tidak muncul sebagai tag <script>
+        aktual  : payload tercermin mentah=False | url='https://www.balaipensi.my.id/sso/login.php'
+[PASS] L-08 | Halaman portal tidak dapat diakses tanpa sesi | Negatif | 3566 ms
+        harapan : Akses langsung /sso/portal.php diarahkan ke form login
+        aktual  : tanpa sesi -> url='https://www.balaipensi.my.id/sso/login.php' | title='Portal Single Sign-On - Balai Penilaian Kompetensi'
+[PASS] L-09 | Logout tanpa sesi tidak membuka akses | Negatif | 3927 ms
+        harapan : Halaman logout berakhir pada form login, bukan area terautentikasi
+        aktual  : logout tanpa sesi -> 'Portal Single Sign-On - Balai Penilaian Kompetensi'
+[PASS] L-10 | Waktu muat halaman login masih wajar | Positif | 2002 ms
+        harapan : Waktu respons halaman login <= 6000 ms
+        aktual  : responseEnd=1931 ms (ambang 6000 ms)
+------------------------------------------------------------------------------
+RINGKASAN Login Pegawai SSO (/sso/login.php) : 10 kasus | 10 PASS | 0 FAIL | 40.7 s
+Screenshot : bukti_fitur_login.png (22 KB)
+RINGKASAN_JSON {"fitur": "Login Pegawai SSO (/sso/login.php)", "berkas": "test_fitur_login.py", "total": 10, "pass": 10, "fail": 0, "durasi_total_s": 40.7, "bukti": "bukti_fitur_login.png", "kasus": [{"kode": "L-01", "nama": "Halaman login SSO tampil", "jenis": "Positif", "harapan": "Title memuat 'Single Sign-On' dan ada heading portal", "aktual": "title='Portal Single Sign-On - Balai Penilaian Kompetensi'", "status": "PASS", "durasi_ms": 69}, {"kode": "L-02", "nama": "Struktur field login sesuai kontrak", "jenis": "Positif", "harapan": "Field identitas (text) dan password (password) wajib diisi, action ke login.php", "aktual": "identitas=text required=true | password=password required=true | action='https://www.balaipensi.my.id/sso/login.php'", "status": "PASS", "durasi_ms": 120}, {"kode": "L-03", "nama": "Submit kosong ditahan validasi klien", "jenis": "Negatif", "harapan": "Form tidak terkirim dan tetap di halaman login", "aktual": "url tetap=True | form valid=False (validasi klien menahan submit)", "status": "PASS", "durasi_ms": 1634}, {"kode": "L-04", "nama": "Kredensial dummy ditolak dengan pesan galat", "jenis": "Negatif", "harapan": "Tetap di halaman login dan muncul pesan kredensial tidak sesuai", "aktual": "pesan='Username/NIP atau kata sandi tidak sesuai.' | url='https://www.balaipensi.my.id/sso/login.php'", "status": "PASS", "durasi_ms": 1898}, {"kode": "L-05", "nama": "Percobaan login gagal tidak membentuk sesi", "jenis": "Negatif", "harapan": "Membuka /sso/portal.php tetap diarahkan ke form login", "aktual": "akses /sso/portal.php setelah gagal login -> 'Portal Single Sign-On - Balai Penilaian Kompetensi'", "status": "PASS", "durasi_ms": 6778}, {"kode": "L-06", "nama": "Muatan SQL injection tidak meloloskan autentikasi", "jenis": "Negatif", "harapan": "Login tetap gagal dan form login masih tampil", "aktual": "setelah muatan SQLi: url='https://www.balaipensi.my.id/sso/login.php' | form login tampil=True", "status": "PASS", "durasi_ms": 3936}, {"kode": "L-07", "nama": "Muatan XSS tidak dieksekusi/tercermin mentah", "jenis": "Negatif", "harapan": "Tidak ada alert dan payload tidak muncul sebagai tag <script>", "aktual": "payload tercermin mentah=False | url='https://www.balaipensi.my.id/sso/login.php'", "status": "PASS", "durasi_ms": 4202}, {"kode": "L-08", "nama": "Halaman portal tidak dapat diakses tanpa sesi", "jenis": "Negatif", "harapan": "Akses langsung /sso/portal.php diarahkan ke form login", "aktual": "tanpa sesi -> url='https://www.balaipensi.my.id/sso/login.php' | title='Portal Single Sign-On - Balai Penilaian Kompetensi'", "status": "PASS", "durasi_ms": 3566}, {"kode": "L-09", "nama": "Logout tanpa sesi tidak membuka akses", "jenis": "Negatif", "harapan": "Halaman logout berakhir pada form login, bukan area terautentikasi", "aktual": "logout tanpa sesi -> 'Portal Single Sign-On - Balai Penilaian Kompetensi'", "status": "PASS", "durasi_ms": 3927}, {"kode": "L-10", "nama": "Waktu muat halaman login masih wajar", "jenis": "Positif", "harapan": "Waktu respons halaman login <= 6000 ms", "aktual": "responseEnd=1931 ms (ambang 6000 ms)", "status": "PASS", "durasi_ms": 2002}]}
+EXIT    : 0
+
+================================================================
+SKRIP   : test_fitur_yanlik.py
+PERINTAH: python -B test_fitur_yanlik.py
+WAKTU   : 2026-12-08 22:19:21
+================================================================
+Browser  : Edge 158.0.4370.61 (headless)
+Muat awal: 742 ms | responseEnd: 568 ms
+------------------------------------------------------------------------------
+[PASS] Y-01 | Halaman penilaian pelayanan tampil | Positif | 74 ms
+        harapan : Title memuat 'Penilaian Pelanggan' dan identitas instansi tampil
+        aktual  : title='Penilaian Pelanggan - Kementerian PU'
+[PASS] Y-02 | Form penilaian dan tombol simpan tersedia | Positif | 64 ms
+        harapan : Form menggunakan POST dan tombol 'SIMPAN PENILAIAN' ada
+        aktual  : method=POST | tombol='SIMPAN PENILAIAN'
+[PASS] Y-03 | Kartu petugas lengkap dan dapat dipilih | Positif | 573 ms
+        harapan : Setiap kartu punya radio wajib, gambar dengan alt, dan label nama
+        aktual  : 6 kartu petugas | radio wajib=6 | gambar+alt valid=6 | label nama=6
+[PASS] Y-04 | Empat opsi tingkat kepuasan tersedia | Positif | 57 ms
+        harapan : Opsi Puas, Cukup Puas, Kurang Puas, Tidak Puas berurutan
+        aktual  : 4 opsi: Puas / Cukup Puas / Kurang Puas / Tidak Puas
+[PASS] Y-05 | Submit tanpa isian ditahan validasi klien | Negatif | 1659 ms
+        harapan : Form tidak terkirim dan tetap di /yanlik/
+        aktual  : url tetap=True | form valid=False | tidak ada data terkirim
+[PASS] Y-06 | Kata kunci kurang dari 3 karakter tidak memicu saran | Negatif | 1797 ms
+        harapan : Dropdown saran tetap tersembunyi
+        aktual  : kata kunci 2 karakter -> dropdown='none'
+[PASS] Y-07 | Kata kunci tanpa hasil ditangani tanpa galat | Negatif | 23061 ms
+        harapan : Dropdown tertutup dan NIP beralih ke mode input manual
+        aktual  : dropdown='none' | label NIP='NIP ANDA (KETIK MANUAL):'
+[FAIL] Y-08 | NIP menolak karakter non-numerik | Negatif | 140 ms
+        harapan : Field NIP menandai/menolak masukan non-digit
+        aktual  : nilai='abcdef' | valid menurut form=True
+[PASS] Y-09 | Form tetap rapi di layar ponsel | Positif | 14506 ms
+        harapan : Tidak ada scroll horizontal pada viewport 390x844
+        aktual  : scrollWidth=390 px vs viewport=390 px
+[FAIL] Y-10 | Waktu muat halaman penilaian masih wajar | Positif | 6421 ms
+        harapan : Waktu respons halaman <= 6000 ms
+        aktual  : responseEnd=6353 ms (ambang 6000 ms), total 6.4 s
+------------------------------------------------------------------------------
+RINGKASAN Penilaian Pelayanan (/yanlik/) : 10 kasus | 8 PASS | 2 FAIL | 66.4 s
+Screenshot : bukti_fitur_yanlik.png (73 KB)
+RINGKASAN_JSON {"fitur": "Penilaian Pelayanan (/yanlik/)", "berkas": "test_fitur_yanlik.py", "total": 10, "pass": 8, "fail": 2, "durasi_total_s": 66.4, "bukti": "bukti_fitur_yanlik.png", "kasus": [{"kode": "Y-01", "nama": "Halaman penilaian pelayanan tampil", "jenis": "Positif", "harapan": "Title memuat 'Penilaian Pelanggan' dan identitas instansi tampil", "aktual": "title='Penilaian Pelanggan - Kementerian PU'", "status": "PASS", "durasi_ms": 74}, {"kode": "Y-02", "nama": "Form penilaian dan tombol simpan tersedia", "jenis": "Positif", "harapan": "Form menggunakan POST dan tombol 'SIMPAN PENILAIAN' ada", "aktual": "method=POST | tombol='SIMPAN PENILAIAN'", "status": "PASS", "durasi_ms": 64}, {"kode": "Y-03", "nama": "Kartu petugas lengkap dan dapat dipilih", "jenis": "Positif", "harapan": "Setiap kartu punya radio wajib, gambar dengan alt, dan label nama", "aktual": "6 kartu petugas | radio wajib=6 | gambar+alt valid=6 | label nama=6", "status": "PASS", "durasi_ms": 573}, {"kode": "Y-04", "nama": "Empat opsi tingkat kepuasan tersedia", "jenis": "Positif", "harapan": "Opsi Puas, Cukup Puas, Kurang Puas, Tidak Puas berurutan", "aktual": "4 opsi: Puas / Cukup Puas / Kurang Puas / Tidak Puas", "status": "PASS", "durasi_ms": 57}, {"kode": "Y-05", "nama": "Submit tanpa isian ditahan validasi klien", "jenis": "Negatif", "harapan": "Form tidak terkirim dan tetap di /yanlik/", "aktual": "url tetap=True | form valid=False | tidak ada data terkirim", "status": "PASS", "durasi_ms": 1659}, {"kode": "Y-06", "nama": "Kata kunci kurang dari 3 karakter tidak memicu saran", "jenis": "Negatif", "harapan": "Dropdown saran tetap tersembunyi", "aktual": "kata kunci 2 karakter -> dropdown='none'", "status": "PASS", "durasi_ms": 1797}, {"kode": "Y-07", "nama": "Kata kunci tanpa hasil ditangani tanpa galat", "jenis": "Negatif", "harapan": "Dropdown tertutup dan NIP beralih ke mode input manual", "aktual": "dropdown='none' | label NIP='NIP ANDA (KETIK MANUAL):'", "status": "PASS", "durasi_ms": 23061}, {"kode": "Y-08", "nama": "NIP menolak karakter non-numerik", "jenis": "Negatif", "harapan": "Field NIP menandai/menolak masukan non-digit", "aktual": "nilai='abcdef' | valid menurut form=True", "status": "FAIL", "durasi_ms": 140}, {"kode": "Y-09", "nama": "Form tetap rapi di layar ponsel", "jenis": "Positif", "harapan": "Tidak ada scroll horizontal pada viewport 390x844", "aktual": "scrollWidth=390 px vs viewport=390 px", "status": "PASS", "durasi_ms": 14506}, {"kode": "Y-10", "nama": "Waktu muat halaman penilaian masih wajar", "jenis": "Positif", "harapan": "Waktu respons halaman <= 6000 ms", "aktual": "responseEnd=6353 ms (ambang 6000 ms), total 6.4 s", "status": "FAIL", "durasi_ms": 6421}]}
+EXIT    : 1
+
+================================================================
+SKRIP   : test_fitur_survei.py
+PERINTAH: python -B test_fitur_survei.py
+WAKTU   : 2026-12-08 22:20:29
+================================================================
+Browser  : Edge 158.0.4370.61 (headless)
+Muat awal: 545 ms | responseEnd: 413 ms
+------------------------------------------------------------------------------
+[PASS] S-01 | Kartu Survey Kepuasan Masyarakat tersedia | Positif | 248 ms
+        harapan : Kartu berjudul 'Survey Kepuasan Masyarakat' ada di beranda
+        aktual  : kartu ditemukan, deskripsi: 'Alat ukur untuk menilai tingkat kepuasan masyarakat terhadap pelayanan'
+[PASS] S-02 | Tautan survei mengarah ke layanan yang benar | Positif | 89 ms
+        harapan : href=https://link-survey-skm.com dan dibuka pada tab baru (target=_blank)
+        aktual  : href='https://link-survey-skm.com/' | target='_blank'
+[PASS] S-03 | Klik kartu membuka layanan pada tab terpisah | Positif | 437 ms
+        harapan : Tab baru terbuka dengan URL https://link-survey-skm.com
+        aktual  : tab baru dibuka: 'https://link-survey-skm.com/'
+[PASS] S-04 | Tujuan survei yang tidak terjangkau ditangani browser | Negatif | 46 ms
+        harapan : Halaman tujuan gagal dimuat dan tidak ada form survei yang terbuka
+        aktual  : url='https://link-survey-skm.com/' | judul='link-survey-skm.com' | isi='Hmmm… can't reach this page  link-survey-skm.com’s server IP address could not be found.  '
+[PASS] S-05 | Rute alternatif /survei.php tidak menyediakan form | Negatif | 203 ms
+        harapan : Tidak ada form survei pada URL tersebut
+        aktual  : field kepuasan=0 | tombol simpan=0 | isi='[an error occurred while processing this directive]'
+[PASS] S-06 | Tautan antar kartu layanan tidak tertukar | Positif | 275 ms
+        harapan : Kartu Penilaian Pelayanan dan Survey Kepuasan Masyarakat punya tujuan berbeda
+        aktual  : penilaian='https://link-penilaian-pelayanan.com' | survei='https://link-survey-skm.com'
+[PASS] S-07 | Setiap kartu punya deskripsi dan penanda tautan | Positif | 64 ms
+        harapan : Deskripsi tidak kosong dan ada penanda panah pada tiap kartu
+        aktual  : deskripsi=54 karakter, panah=1 ; deskripsi=92 karakter, panah=1
+[PASS] S-08 | Waktu muat beranda sebelum navigasi masih wajar | Positif | 138 ms
+        harapan : Waktu respons halaman <= 6000 ms
+        aktual  : responseEnd=79 ms (ambang 6000 ms)
+------------------------------------------------------------------------------
+RINGKASAN Navigasi Survey Kepuasan Masyarakat : 8 kasus | 8 PASS | 0 FAIL | 7.6 s
+Screenshot : bukti_fitur_survei.png (34 KB)
+RINGKASAN_JSON {"fitur": "Navigasi Survey Kepuasan Masyarakat", "berkas": "test_fitur_survei.py", "total": 8, "pass": 8, "fail": 0, "durasi_total_s": 7.6, "bukti": "bukti_fitur_survei.png", "kasus": [{"kode": "S-01", "nama": "Kartu Survey Kepuasan Masyarakat tersedia", "jenis": "Positif", "harapan": "Kartu berjudul 'Survey Kepuasan Masyarakat' ada di beranda", "aktual": "kartu ditemukan, deskripsi: 'Alat ukur untuk menilai tingkat kepuasan masyarakat terhadap pelayanan'", "status": "PASS", "durasi_ms": 248}, {"kode": "S-02", "nama": "Tautan survei mengarah ke layanan yang benar", "jenis": "Positif", "harapan": "href=https://link-survey-skm.com dan dibuka pada tab baru (target=_blank)", "aktual": "href='https://link-survey-skm.com/' | target='_blank'", "status": "PASS", "durasi_ms": 89}, {"kode": "S-03", "nama": "Klik kartu membuka layanan pada tab terpisah", "jenis": "Positif", "harapan": "Tab baru terbuka dengan URL https://link-survey-skm.com", "aktual": "tab baru dibuka: 'https://link-survey-skm.com/'", "status": "PASS", "durasi_ms": 437}, {"kode": "S-04", "nama": "Tujuan survei yang tidak terjangkau ditangani browser", "jenis": "Negatif", "harapan": "Halaman tujuan gagal dimuat dan tidak ada form survei yang terbuka", "aktual": "url='https://link-survey-skm.com/' | judul='link-survey-skm.com' | isi='Hmmm… can't reach this page  link-survey-skm.com’s server IP address could not be found.  '", "status": "PASS", "durasi_ms": 46}, {"kode": "S-05", "nama": "Rute alternatif /survei.php tidak menyediakan form", "jenis": "Negatif", "harapan": "Tidak ada form survei pada URL tersebut", "aktual": "field kepuasan=0 | tombol simpan=0 | isi='[an error occurred while processing this directive]'", "status": "PASS", "durasi_ms": 203}, {"kode": "S-06", "nama": "Tautan antar kartu layanan tidak tertukar", "jenis": "Positif", "harapan": "Kartu Penilaian Pelayanan dan Survey Kepuasan Masyarakat punya tujuan berbeda", "aktual": "penilaian='https://link-penilaian-pelayanan.com' | survei='https://link-survey-skm.com'", "status": "PASS", "durasi_ms": 275}, {"kode": "S-07", "nama": "Setiap kartu punya deskripsi dan penanda tautan", "jenis": "Positif", "harapan": "Deskripsi tidak kosong dan ada penanda panah pada tiap kartu", "aktual": "deskripsi=54 karakter, panah=1 ; deskripsi=92 karakter, panah=1", "status": "PASS", "durasi_ms": 64}, {"kode": "S-08", "nama": "Waktu muat beranda sebelum navigasi masih wajar", "jenis": "Positif", "harapan": "Waktu respons halaman <= 6000 ms", "aktual": "responseEnd=79 ms (ambang 6000 ms)", "status": "PASS", "durasi_ms": 138}]}
+EXIT    : 0
+
